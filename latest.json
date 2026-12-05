@@ -1,15 +1,15 @@
 {
-  "ver": "3.3.2",
-  "sha256": "1097bcd19c0c776b679c33a2e03b04f0681bc508141164c5b9b59fcc9c8a46b0",
-  "bytes": 77355,
-  "file": "app_src-3.3.2.zip",
+  "ver": "3.3.3",
+  "sha256": "6afb75a7d79367e0f9baea426212be61235c5339821dbfc59218f4d0be07c9f8",
+  "bytes": 77348,
+  "file": "app_src-3.3.3.zip",
   "urls": [
-    "https://raw.githubusercontent.com/ziyouitiankong/nanomgr-updates/main/app_src-3.3.2.zip",
-    "https://ghfast.top/https://raw.githubusercontent.com/ziyouitiankong/nanomgr-updates/main/app_src-3.3.2.zip",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ziyouitiankong/nanomgr-updates/main/app_src-3.3.2.zip"
+    "https://raw.githubusercontent.com/ziyouitiankong/nanomgr-updates/main/app_src-3.3.3.zip",
+    "https://ghfast.top/https://raw.githubusercontent.com/ziyouitiankong/nanomgr-updates/main/app_src-3.3.3.zip",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ziyouitiankong/nanomgr-updates/main/app_src-3.3.3.zip"
   ],
   "note": "节点管理器 Windows 热更包（解压到程序目录即生效，或由程序自动更新）",
-  "ts": "2026-12-05T17:43:26",
+  "ts": "2026-12-05T19:43:12",
   "files": [
     "alerts.py",
     "app_gui.py",
