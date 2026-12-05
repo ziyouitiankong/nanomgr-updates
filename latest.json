@@ -1,26 +1,32 @@
 {
-  "ver": "2.9",
-  "sha256": "b55ceec500e9146fe8bbd7d49a597c91f3f50d27db77759de7171d49d8823a66",
-  "bytes": 49525,
-  "file": "app_src-2.9.zip",
+  "ver": "3.2",
+  "sha256": "e8595550e9a778e625e7c55316d002066e874fb8575cf5500a88560dd7598c70",
+  "bytes": 74526,
+  "file": "app_src-3.2.zip",
   "urls": [
-    "https://raw.githubusercontent.com/ziyouitiankong/nanomgr-updates/main/app_src-2.9.zip",
-    "https://ghfast.top/https://raw.githubusercontent.com/ziyouitiankong/nanomgr-updates/main/app_src-2.9.zip",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/ziyouitiankong/nanomgr-updates/main/app_src-2.9.zip"
+    "https://raw.githubusercontent.com/ziyouitiankong/nanomgr-updates/main/app_src-3.2.zip",
+    "https://ghfast.top/https://raw.githubusercontent.com/ziyouitiankong/nanomgr-updates/main/app_src-3.2.zip",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/ziyouitiankong/nanomgr-updates/main/app_src-3.2.zip"
   ],
   "note": "节点管理器 Windows 热更包（解压到程序目录即生效，或由程序自动更新）",
-  "ts": "2026-12-04T19:34:55",
+  "ts": "2026-12-05T09:24:36",
   "files": [
+    "alerts.py",
     "app_gui.py",
+    "asset_ui.py",
     "auto_daily.py",
     "auto_scan.py",
     "graveyard.py",
+    "histdb.py",
+    "lat_ui.py",
     "measure3.py",
     "nodemanager.py",
     "parse2.py",
     "sched_ui.py",
     "single_speed.py",
     "sources.py",
+    "speed_targets.py",
+    "tray.py",
     "version.txt"
   ]
 }
